@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="labi/labi.csproj" />
+  <Project Path="llab2/llab2.csproj" />
+</Solution>
